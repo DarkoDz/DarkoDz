@@ -1,4 +1,8 @@
 # 💫 About Me:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Darko;Full-Stack+Developer;Python+%26+JavaScript;Discord+Bot+Developer" />
+</p>
+
 <br><br>I build software, automate workflows, and turn ideas into practical tools.<br><br>- Full-stack developer working primarily with **Python and JavaScript**<br>- Building **Discord bots, desktop applications, and CLI tools**<br>- Focused on clean code, lightweight solutions, and solid performance<br>- Always exploring new technologies and working on something new
 
 
